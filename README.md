@@ -16,18 +16,6 @@
 
 ---
 
-## 🧠 About me
-
-Software engineer who turns ideas into scalable, well-architected products. Comfortable across the stack — from frontend microinteractions and 3D scenes to backend microservices and database modeling.
-
-- 🚀 Currently building **[Portfolio](https://github.com/ajmaqpaulo/Portfolio)** — an interactive 17-area engineering showcase with Three.js, custom GLSL shaders, and bilingual content
-- 📚 **26 verified certifications** across Frontend, Backend, Architecture, DevOps, Databases, and Methodologies
-- 🎓 Pursuing my degree in **Systems Engineering** (4th year)
-- 🧠 Currently sharpening: **Microservices · Mobile architecture · Cloud-native patterns**
-- 💬 Reach me on [LinkedIn](https://www.linkedin.com/in/paulo-andrade-723194279/) or [Email](mailto:paulo.andrade.ponciano@gmail.com)
-
----
-
 ## ⚡ Tech Stack
 
 ### 🎨 Frontend
@@ -79,20 +67,14 @@ Software engineer who turns ideas into scalable, well-architected products. Comf
 ## 📊 GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/ajmaqpaulo">
-    <img height="170em" src="https://github-readme-stats.vercel.app/api?username=ajmaqpaulo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE" />
-  </a>
-  <a href="https://github.com/ajmaqpaulo">
-    <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajmaqpaulo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&langs_count=10" />
-  </a>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=ajmaqpaulo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajmaqpaulo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&langs_count=10" alt="Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <a href="https://github.com/ajmaqpaulo">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=ajmaqpaulo&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" />
-  </a>
+  <img src="https://streak-stats.demolab.com?user=ajmaqpaulo&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub Streak" />
 </div>
 
 ---
@@ -100,49 +82,5 @@ Software engineer who turns ideas into scalable, well-architected products. Comf
 ## 🏆 Achievements
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ajmaqpaulo&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=15" />
-</div>
-
----
-
-## 📜 Featured Certifications
-
-A glimpse of my 26 verified credentials — see them all live in [my portfolio](https://github.com/ajmaqpaulo/Portfolio).
-
-| Stack | Certification | Issuer |
-|------|---------------|--------|
-| Backend | .NET Core Microservices · The Complete Guide | Udemy |
-| Backend | Spring Framework | Coursera |
-| Backend | Full Stack: Angular and Java Spring Boot | Udemy |
-| Architecture | Patrones de diseño y SOLID en C# .NET | Udemy |
-| Architecture | Principios SOLID y Clean Code | Udemy |
-| Frontend | Mastering Angular Development | Coursera |
-| Frontend | Advanced React | Coursera |
-| Frontend | Fundamentals of VueJS · NuxtJS | Coursera |
-| DevOps | Docker Certified Associate Exam Prep | Coursera |
-| DevOps | Google IT Automation with Python | Coursera |
-| Databases | Advanced MySQL Topics · T-SQL Bootcamp | Coursera |
-| Methodologies | PMP Exam Prep · 35 PDU | Udemy |
-| Methodologies | Scrum Master Certification | Coursera |
-
----
-
-## 📫 Let's Connect
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/paulo-andrade-723194279/">
-    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:paulo.andrade.ponciano@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/ajmaqpaulo/Portfolio">
-    <img src="https://img.shields.io/badge/-Portfolio-22D3EE?style=for-the-badge&logo=github&logoColor=000" alt="Portfolio" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <sub>⚡ Always learning. Always shipping. ⚡</sub>
+  <img src="https://github-profile-trophy.vercel.app/?username=ajmaqpaulo&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=15" alt="GitHub Trophies" />
 </div>
