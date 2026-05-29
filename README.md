@@ -67,8 +67,8 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=ajmaqpaulo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajmaqpaulo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&langs_count=10" alt="Top Languages" />
+  <img height="170em" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=ajmaqpaulo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE" alt="GitHub Stats" />
+  <img height="170em" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=ajmaqpaulo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&langs_count=10" alt="Top Languages" />
 </div>
 
 <br />
@@ -79,8 +79,8 @@
 
 ---
 
-## 🏆 Achievements
+## 📈 Activity Graph
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ajmaqpaulo&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=15" alt="GitHub Trophies" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ajmaqpaulo&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=22D3EE&line=22D3EE&point=FFFFFF&area=true&area_color=22D3EE" alt="Activity Graph" />
 </div>
